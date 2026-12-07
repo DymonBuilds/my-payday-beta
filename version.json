@@ -1,1 +1,1 @@
-{"version":"3.1.0-alpha.2","notes":["Salaried and hourly weekly timesheets","Salary Worth Calculator with saved week integration","Recorded uncompensated time value","Job comparison using actual working hours","Backup support for new settings"]}
+{"version":"3.1.0-alpha.3","notes":["Daily and weekly shared time entry","Optional live clock and break tracking","Multiple shifts and paid/unpaid leave","PTO balance and calculator persistence","Legacy timesheet migration"]}
